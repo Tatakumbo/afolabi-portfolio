@@ -42,7 +42,7 @@ export default function Socials() {
     return (<Stagger>
         <div className="pt-5 inline-flex gap-5">
             {Medias.map((Media, index) => <div key={index} className="relative inline-block group"><StaggerItem>
-                <a href={Media.link}>{Media.icon}</a>
+                <a href={Media.link} target="_blank" >{Media.icon}</a>
                 <span className="hidden group-hover:block absolute left-2 text-[10px] border rounded-md border-zinc-200 px-3 py-1 bottom-full pointer-events-none z-100 shadow-sm ">{Media.title}</span></StaggerItem>
             </div>
             )}

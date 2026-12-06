@@ -12,6 +12,7 @@ import Resume from './pages/Resume';
 import Dashboard from './pages/admin/Dashboard';
 import ManageBlog from './pages/admin/ManageBlog';
 import ManageProjects from './pages/admin/ManageProjects';
+import { Analytics } from "@vercel/analytics/react"
 
 function App() {
   const path = usePath();
@@ -45,10 +46,11 @@ function App() {
           >
             {page}
           </motion.div>
+          <Analytics></Analytics>
         </AnimatePresence>
       </Layout>
     </MotionConfig>
   );
-}
+} 
 
 export default App;

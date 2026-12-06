@@ -1,5 +1,5 @@
 import type { ReactNode } from 'react';
-import { Info } from 'lucide-react';
+// import { Info } from 'lucide-react';
 import Link from '../ui/Link';
 import SectionHeading from '../ui/SectionHeading';
 
@@ -19,14 +19,14 @@ type AdminLayoutProps = {
 export default function AdminLayout({ title, description, actions, children }: AdminLayoutProps) {
   return (
     <div className="py-8">
-      <div className="mb-6 flex items-start gap-3 rounded-lg border border-border bg-muted/50 p-3 text-sm text-muted-foreground">
+      {/* <div className="mb-6 flex items-start gap-3 rounded-lg border border-border bg-muted/40 p-3 text-sm text-muted-foreground">
         <Info size={16} className="mt-0.5 shrink-0" aria-hidden="true" />
         <p>
           This is a content editor. Changes are saved in <strong className="text-foreground">this browser only</strong>,
-          so you can preview them and visitors never see them. Export the JSON from the dashboard and commit it to
-          publish.
+          so you can preview them and other visitors never see them. 
         </p>
-      </div>
+      </div> */}
+      
 
       <nav aria-label="Admin" className="mb-8 flex gap-6 border-b border-border">
         {tabs.map((tab) => (

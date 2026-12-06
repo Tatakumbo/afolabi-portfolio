@@ -5,7 +5,7 @@
     "summary": "A web app for managing patients, prescriptions, dispensing and inventory in a pharmacy.",
     "tags": ["PHP", "MySQL"],
     "image":"/public/images/projects/ppms.png",
-    "repo":"http://github.com",
+    "repo":"https://github.com/Tatakumbo/ppms",
     "link":"https://pharmacymanagement.freedev.app/"
   },
   {
@@ -14,6 +14,7 @@
     "summary": "A case study of a system that lets community members report complaints.",
     "image":"/public/images/projects/ccrs.png",
     "tags": ["Case study", "PHP", "MySQL"],
+    "repo":"https://github.com/Tatakumbo/ccrs",
     "link":"https://communitycomplaints.freedev.app/"
   },
   {
