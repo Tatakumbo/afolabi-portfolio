@@ -12,6 +12,7 @@ import Resume from './pages/Resume';
 import Dashboard from './pages/admin/Dashboard';
 import ManageBlog from './pages/admin/ManageBlog';
 import ManageProjects from './pages/admin/ManageProjects';
+import { Analytics } from "@vercel/analytics/react"
 
 function App() {
   const path = usePath();
@@ -35,8 +36,7 @@ function App() {
     <MotionConfig reducedMotion="user">
       <Layout>
         <AnimatePresence mode="wait" initial={false}>
-          {/* Admin tabs share one key, so moving between them is instant instead of fading. */}
-          <motion.div
+             <motion.div
             key={isAdmin ? 'admin' : path}
             initial={{ opacity: 0, y: 8 }}
             animate={{ opacity: 1, y: 0 }}
@@ -45,10 +45,11 @@ function App() {
           >
             {page}
           </motion.div>
+          <Analytics></Analytics>
         </AnimatePresence>
-      </Layout>
+      </Layout>                               
     </MotionConfig>
   );
-}
+} 
 
 export default App;

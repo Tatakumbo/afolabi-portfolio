@@ -16,7 +16,7 @@ export default function Link({ to, children, className = '', exact = false, onCl
 
   return (
     <a
-      href={`#${to}`}
+      href={`${to}`}
       aria-current={isCurrent ? 'page' : undefined}
       onClick={onClick}
       className={className}

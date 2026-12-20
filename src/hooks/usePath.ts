@@ -1,6 +1,6 @@
 import { useEffect, useState } from 'react';
 
-// Reads the route from the URL hash: "#/about" -> "/about". Empty hash means home.
+
 function getPath(): string {
   const hash = window.location.hash.replace(/^#/, '');
   return hash || '/';
