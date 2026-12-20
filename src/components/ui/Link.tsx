@@ -10,13 +10,12 @@ type LinkProps = {
 };
 
 // Hash link that marks itself as the current page, so styles can use aria-[current=page]:.
-// When you switch to react-router-dom, replace this with <NavLink>.
 export default function Link({ to, children, className = '', exact = false, onClick }: LinkProps) {
   const isCurrent = useIsCurrent(to, exact);
 
   return (
     <a
-      href={`${to}`}
+      href={`#${to}`}
       aria-current={isCurrent ? 'page' : undefined}
       onClick={onClick}
       className={className}
