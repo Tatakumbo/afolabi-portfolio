@@ -36,8 +36,7 @@ function App() {
     <MotionConfig reducedMotion="user">
       <Layout>
         <AnimatePresence mode="wait" initial={false}>
-          {/* Admin tabs share one key, so moving between them is instant instead of fading. */}
-          <motion.div
+             <motion.div
             key={isAdmin ? 'admin' : path}
             initial={{ opacity: 0, y: 8 }}
             animate={{ opacity: 1, y: 0 }}
@@ -48,7 +47,7 @@ function App() {
           </motion.div>
           <Analytics></Analytics>
         </AnimatePresence>
-      </Layout>
+      </Layout>                               
     </MotionConfig>
   );
 } 

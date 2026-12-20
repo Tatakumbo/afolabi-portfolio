@@ -51,7 +51,6 @@
 }
 
 @theme inline {
-  /* Geist isn't installed, so use the system stack. Add a real font later with @fontsource. */
   --font-sans: ui-sans-serif, system-ui, sans-serif;
   --font-mono: ui-monospace, monospace;
 
